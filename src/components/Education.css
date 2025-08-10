@@ -1,0 +1,358 @@
+.education {
+  padding: 100px 0;
+  position: relative;
+}
+
+.education-content {
+  display: grid;
+  gap: 4rem;
+}
+
+/* Timeline Styles */
+.education-timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.education-timeline::before {
+  content: '';
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--gradient-3);
+  border-radius: 2px;
+}
+
+.education-item {
+  position: relative;
+  margin-bottom: 3rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.education-item.fade-in-up {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.education-marker {
+  position: absolute;
+  left: -1.75rem;
+  top: 1rem;
+}
+
+.education-dot {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 4px solid var(--bg-dark);
+  position: relative;
+  z-index: 2;
+}
+
+.education-dot.degree {
+  background: var(--gradient-3);
+  box-shadow: 0 0 0 4px rgba(0, 212, 255, 0.3);
+}
+
+.education-dot.secondary {
+  background: var(--gradient-2);
+  box-shadow: 0 0 0 4px rgba(255, 107, 107, 0.3);
+}
+
+.education-content-card {
+  padding: 2rem;
+  margin-left: 1rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  border-left: 4px solid var(--primary-color);
+}
+
+.education-content-card:hover {
+  transform: translateY(-5px);
+  border-left-color: var(--accent-color);
+}
+
+.education-header {
+  margin-bottom: 2rem;
+}
+
+.education-degree {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.education-field {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.education-institution {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.education-institution i {
+  color: var(--accent-color);
+}
+
+.education-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.education-period,
+.education-grade {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.education-period i,
+.education-grade i {
+  color: var(--primary-color);
+}
+
+.education-status {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.education-status.final-year {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+  border: 1px solid #4caf50;
+}
+
+.education-status.completed {
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196f3;
+  border: 1px solid #2196f3;
+}
+
+.education-details {
+  display: grid;
+  gap: 2rem;
+}
+
+.education-subjects h5,
+.education-achievements h5 {
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+}
+
+.subject-tag {
+  padding: 0.6rem 1rem;
+  background: rgba(0, 212, 255, 0.1);
+  color: var(--primary-color);
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.subject-tag:hover {
+  background: rgba(0, 212, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.education-achievements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.education-achievements li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 0.8rem;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.education-achievements li::before {
+  content: '🎯';
+  position: absolute;
+  left: 0;
+  font-size: 1rem;
+}
+
+/* Certifications Section */
+.section-title-small {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+}
+
+.section-title-small i {
+  font-size: 1.2rem;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.certification-card {
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+  border-left: 4px solid var(--accent-color);
+}
+
+.certification-card.fade-in-up {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.certification-card:hover {
+  transform: translateY(-5px);
+  border-left-color: var(--primary-color);
+}
+
+.certification-icon {
+  width: 60px;
+  height: 60px;
+  background: var(--gradient-4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.certification-info {
+  flex: 1;
+}
+
+.certification-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.certification-issuer {
+  color: var(--primary-color);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.certification-date {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.certification-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Academic Performance Indicator */
+.education-item:first-child .education-content-card::after {
+  content: 'Currently Pursuing';
+  position: absolute;
+  top: -10px;
+  right: 2rem;
+  background: var(--gradient-3);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .education-timeline {
+    padding-left: 1rem;
+  }
+  
+  .education-timeline::before {
+    left: 0.5rem;
+  }
+  
+  .education-marker {
+    left: -1.25rem;
+  }
+  
+  .education-content-card {
+    margin-left: 0.5rem;
+  }
+  
+  .subjects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .certification-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .education-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .education-degree {
+    font-size: 1.5rem;
+  }
+  
+  .education-field {
+    font-size: 1.1rem;
+  }
+}
